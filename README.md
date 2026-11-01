@@ -1,5 +1,5 @@
-# 💫 About Me:
-I am currently studying as a student in Indraprastha Institute of Information technology, Delhi pursuing Computer Science and Engineering
+# About Me:
+I am currently studying as a student in Indraprastha Institute of Information technology, Delhi pursuing Computer Science and Engineering.
 
 
 ## 🌐 Socials:
